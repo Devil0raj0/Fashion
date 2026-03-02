@@ -1,0 +1,26 @@
+# Virtual environments
+venv/
+venv_linux/
+venv_windows/
+tf_gpu_env/
+
+# Dataset
+dataset/
+
+# Models & ML files
+*.h5
+*.npy
+*.pkl
+*.ckpt
+
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
